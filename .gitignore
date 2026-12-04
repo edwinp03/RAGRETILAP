@@ -1,0 +1,13 @@
+# Created by venv; see https://docs.python.org/3/library/venv.html
+# Variables de entorno (Protege tu API KEY)
+.env
+
+# Entorno virtual
+env/
+
+# Base de datos vectorial local
+chroma_retilap_v3/
+
+# Archivos temporales de Python
+__pycache__/
+*.py[cod]
