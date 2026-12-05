@@ -25,9 +25,7 @@ El conocimiento base del asistente se construyó a partir de los tres libros ofi
 El sistema opera en dos fases: una etapa de **indexación persistente** de los PDFs y una etapa de **consulta agéntica** orquestada con LangChain y Groq.
 
 ```text
-====================================================================================
 FASE 1: INGESTA Y VECTORIZACIÓN (Offline / --reindex)
-====================================================================================
   [PDFs: Libros 1, 2 y 3]
            │
            ▼  PyPDFLoader + Regex (elimina encabezados y pies institucionales)
@@ -39,9 +37,7 @@ FASE 1: INGESTA Y VECTORIZACIÓN (Offline / --reindex)
            ▼  HuggingFaceEmbeddings (Qwen/Qwen3-Embedding-0.6B en CPU)
   [Base Vectorial Persistente: ChromaDB (chroma_retilap_v3/)]
 
-====================================================================================
 FASE 2: CONSULTA AGÉNTICA (Tiempo de Ejecución)
-====================================================================================
   [Pregunta del Usuario] + [Historial (últimos 4 turnos)]
            │
            ▼
@@ -120,9 +116,7 @@ Pregunta> Una luminaria solar de 30 W tiene batería de 12,8 V y 20 Ah con DOD d
          argumentos: {'capacidad_ah': 20, 'dod': 0.8, 'potencia_w': 30, 'tension_v': 12.8}
          FUENTES: RETILAP Libro 1, págs. 6-7 (Ecuación 1); cálculo local
 
-======================================================================
 LUMEN:
-======================================================================
 La autonomía de la luminaria solar se calcula mediante la Ecuación 1 del RETILAP:
 
 $$\text{Autonomía} = \frac{C \cdot V \cdot \text{DOD}}{P} = \frac{20 \cdot 12.8 \cdot 0.8}{30} = 6.83\text{ h}$$
@@ -130,6 +124,5 @@ $$\text{Autonomía} = \frac{C \cdot V \cdot \text{DOD}}{P} = \frac{20 \cdot 12.8
 La luminaria tiene **6.83 horas** de autonomía.
 
 Fuentes: RETILAP Libro 1, págs. 6-7 (Ecuación 1); cálculo local
-======================================================================
 ```
 
