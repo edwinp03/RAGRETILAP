@@ -35,7 +35,6 @@ COLLECTION_NAME = "retilap_2026"
 CHUNK_SIZE = 1600
 CHUNK_OVERLAP = 200
 TOP_K = 6
-
 load_dotenv()
 
 EMBEDDING_MODEL = os.getenv("EMBEDDING_MODEL", "Qwen/Qwen3-Embedding-0.6B")
