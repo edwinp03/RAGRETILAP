@@ -4,7 +4,9 @@ langchain-text-splitters
 langchain-chroma
 langchain-huggingface
 langchain-groq
-sentence-transformers
+langchain-tavily
+sentence-transformers>=2.7.0
+transformers>=4.51.0
 chromadb
 pypdf
 python-dotenv
