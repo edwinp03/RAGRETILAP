@@ -69,13 +69,15 @@ FASE 2: CONSULTA AGÉNTICA (Tiempo de Ejecución)
 
 ## 📋 Reglas del prompt
 
-1. **Documentos primero:** siempre se consulta `buscar_en_documentos` antes que cualquier otra fuente.
-2. Si la respuesta no está en los documentos, lo dice explícitamente y solo entonces usa la web.
-3. Lo que viene de la web se presenta en una sección aparte, marcada como externa.
-4. Cada respuesta termina con "Fuentes": documento y páginas, y URLs si las hubo.
-5. Si no está ni en los documentos ni en la web, lo dice sin inventar.
-6. Los cálculos se hacen con las calculadoras, no de memoria.
-7. **Preguntas fuera del dominio:** explica que no son de su alcance y no usa la web.
+1. Documentos primero: Siempre llama antes a buscar_en_documentos; si la pregunta involucra varios libros, hace una búsqueda separada por cada libro.
+2.	Búsqueda web condicionada: Si la respuesta no está en los documentos, lo dice explícitamente y solo entonces usa la web (buscar_en_web). No realiza consultas web que no estén relacionadas con el alumbrado público.
+3.	Información externa separada: La información obtenida de la web se presenta en una sección aparte titulada "Información externa a los documentos (web)", sin mezclarla con los PDFs.
+4.	Fuentes obligatorias: Cada respuesta termina siempre con una sección "Fuentes:" que detalla el documento, las páginas consultadas y las URLs (si se usó la web).
+5.	Cero alucinaciones: Si no encuentra la respuesta ni en los documentos ni en la web, lo dice claramente sin inventar datos.
+6.	Uso de calculadoras: Para cálculos (autonomía fotovoltaica, eficacia luminosa) usa las herramientas matemáticas; nunca calcula de memoria y pide los datos faltantes al usuario.
+7.	Manejo de temas fuera de dominio: Si la pregunta no es de iluminación o RETILAP, consulta los documentos y, si no hay nada, explica amablemente que está fuera de su dominio sin usar la web.
+8.	Restricción de lectura directa (Regla 8): No usa la herramienta leer_pagina a menos que el usuario haya especificado claramente el libro y la página; solo cita páginas que aparezcan en los resultados de las herramientas.
+
 
 ## ⚙️ Instalación y ejecución
 
