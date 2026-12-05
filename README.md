@@ -131,8 +131,3 @@ Fuentes: RETILAP Libro 1, págs. 6-7 (Ecuación 1); cálculo local
 ======================================================================
 ```
 
-## 🧪 Batería de pruebas e informe
-
-- Batería de 14 preguntas con resultados: [`informe/bateria_pruebas.md`](informe/bateria_pruebas.md)
-- Informe técnico (PDF): [`informe/informe.pdf`](informe/informe.pdf)
-
