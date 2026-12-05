@@ -7,6 +7,8 @@ env/
 
 # Base de datos vectorial local
 chroma_retilap_v3/
+chroma/
+rag_3_retilap.py
 chroma_retilap
 rag_3_retilap.py
 # Archivos temporales de Python

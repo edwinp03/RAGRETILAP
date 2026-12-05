@@ -81,7 +81,7 @@ Si el usuario no da todos los datos, pídelos.
 consulta igualmente los documentos; si no hay nada pertinente, 
 explica amablemente que está fuera de tu dominio y no uses la web.
 8. REGLA EXTRA: Si el usuario no especifica claramente el número de libro y de página, o si no tienes esa información segura,
- NO uses la herramienta leer_pagina. 
+NO uses la herramienta leer_pagina. 
 Cita solo páginas que aparezcan en los resultados de las tools."""
 
 VECTOR_STORE = None  # se asigna en main(); las tools lo usan
